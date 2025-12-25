@@ -1,0 +1,27 @@
+# --- Archivos de Python compilados (Basura) ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Entornos Virtuales (¡MUY IMPORTANTE!) ---
+# Esto evita que subas las miles de librerías a GitHub
+.venv/
+venv/
+env/
+
+# --- Seguridad de Streamlit (¡CRÍTICO!) ---
+# Esto evita que subas tu CLAVE DE GOOGLE a internet.
+# Ignoramos el archivo de secretos...
+.streamlit/secrets.toml
+
+# ...pero permitimos subir la configuración de tema si la tuvieras
+! .streamlit/config.toml
+
+# --- Configuración del Editor (VS Code) ---
+.vscode/
+.idea/
+
+# --- Archivos del Sistema Operativo ---
+.DS_Store
+Thumbs.db
